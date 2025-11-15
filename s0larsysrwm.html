@@ -1,0 +1,28 @@
+<html>
+
+<head>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+
+<body>
+    <a-scene >
+         <a-sphere position = "0 1 -5" radius = "12" src = "sun.png" animation ="property:rotation;to: 0 360 0; loop: true; dur: 50000">
+         <a-sphere position = "0 1 -15" radius = "3" src = "mercury.jpg" animation ="property:rotation;to: 0 360 0; loop: true; dur: 5000"></a-sphere>
+         <a-sphere position = "0 1 -27" radius = "4" src = "venus.jpg" animation ="property:rotation;to: 0 360 0; loop: true; dur: 10000"></a-sphere>
+         <a-sphere position = "0 1 -38" radius = "4.5" src = "earth.jpg" animation ="property:rotation;to: 0 360 0; loop: true; dur: 20000"></a-sphere>
+         <a-sphere position = "0 1 -50" radius = "4.5" src = "mars.jpg" animation ="property:rotation;to: 0 360 0; loop: true; dur: 20000"></a-sphere>
+         <a-sphere position = "0 1 -72" radius = "9" src = "jupiter.jpg" animation ="property:rotation;to: 0 360 0; loop: true; dur: 40000"></a-sphere>
+         <a-sphere position = "0 1 -90" radius = "7" src = "saturn.jpeg" animation ="property:rotation;to: 0 360 0; loop: true; dur: 20000"></a-sphere>
+         <a-sphere position = "0 1 -104" radius = "5" src = "neptune.jpg" animation ="property:rotation;to: 0 360 0; loop: true; dur: 20000"></a-sphere>
+
+        <a-box position ="0 1 -5" color = "orange"></a-box>
+        <a-sphere position = "0 3 -5" color = "orange" radius = 1></a-sphere>
+        <a-cylinder position = "0 2 -5" color = "orange" height = 2></a-cylinder>
+        <a-sphere position = "0 2.8 -4.6" color = "lightblue" radius = 0.8></a-sphere>
+        <a-box position ="0 2 -5.8" color = "orange"></a-box>        
+        </a-sphere>
+        <a-sky src = "space.png"></a-sky>
+    </a-scene>
+</body>
+
+</html>
